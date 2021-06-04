@@ -1,6 +1,10 @@
 [Home](Home)<br>
 
 ## API
+#### love.
+* [update()](love.update())
+* [draw()](love.draw())
+
 #### love.graphics.
 * [setColor(r,g,b,a)](love.graphics.setcolor)
 * [getColor()](love.graphics.getcolor)
