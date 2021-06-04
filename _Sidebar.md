@@ -2,9 +2,9 @@
 
 ## API
 #### love.
-* [init()](love.init())
-* [update()](love.update())
-* [draw()](love.draw())
+* [init()](love.init)
+* [update()](love.update)
+* [draw()](love.draw)
 
 #### love.graphics.
 * [setColor(r,g,b,a)](love.graphics.setcolor)
