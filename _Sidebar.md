@@ -3,7 +3,7 @@
 ## API
 #### love.graphics.
 * [setColor(r,g,b,a)](love.graphics.setcolor)
-* [getColor](love.graphics.getcolor)
-* [setFont](love.graphics.setfont)
-* [print](love.graphics.print)
+* [getColor()](love.graphics.getcolor)
+* [setFont(font)](love.graphics.setfont)
+* [print(text,x,t,sx,sy)](love.graphics.print)
 
