@@ -12,6 +12,7 @@
 * [setFont(font)](love.graphics.setfont)
 * [print(text,x,y,sx,sy)](love.graphics.print)
 * [rectangle(mode,x,y,w,h)](love.graphics.rectangle)
+* [circle(mode,x,y,radius)](love.graphics.circle)
 * [line(x,y,x2,y2)](love.graphics.line)
 
 #### love.window.
