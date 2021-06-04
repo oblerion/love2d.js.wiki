@@ -12,3 +12,5 @@
 * [setFont(font)](love.graphics.setfont)
 * [print(text,x,y,sx,sy)](love.graphics.print)
 
+#### love.window.
+* [setMode(width,height)](love.window.setMode)
