@@ -15,5 +15,7 @@
 * [circle(mode,x,y,radius)](love.graphics.circle)
 * [line(x,y,x2,y2)](love.graphics.line)
 
+#### love.keyboard.
+* [isDown(key)](love.keyboard.isdown)
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
