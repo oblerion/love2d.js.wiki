@@ -2,6 +2,7 @@
 
 ## API
 #### love.
+* [init()](love.init())
 * [update()](love.update())
 * [draw()](love.draw())
 
