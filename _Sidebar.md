@@ -2,8 +2,8 @@
 
 ## API
 #### love.graphics.
-* [setColor](setcolor)
-* [getColor](getcolor)
-* [setFont](setfont)
-* [print](print)
+* [setColor](love.graphics.setcolor)
+* [getColor](love.graphics.getcolor)
+* [setFont](love.graphics.setfont)
+* [print](love.graphics.print)
 
