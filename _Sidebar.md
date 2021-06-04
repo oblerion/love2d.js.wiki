@@ -11,6 +11,7 @@
 * [getColor()](love.graphics.getcolor)
 * [setFont(font)](love.graphics.setfont)
 * [print(text,x,y,sx,sy)](love.graphics.print)
+* [rectangle(mode,x,y,w,h)](love.graphics.rectangle)
 
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
