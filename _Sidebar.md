@@ -19,9 +19,9 @@
 * [isDown(key)](love.keyboard.isdown)
 
 #### love.mouse.
-* [getX()](love.mouse.getX())
-* [getY()](love.mouse.getY())
-* [isDown(btn,btn2,btn3)](love.mouse.isDown(btn,btn2,btn3))
+* [getX()](love.mouse.getX)
+* [getY()](love.mouse.getY)
+* [isDown(btn,btn2,btn3)](love.mouse.isDown)
 
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
