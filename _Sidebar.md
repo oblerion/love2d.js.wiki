@@ -1,34 +1,8 @@
 [Home](Home)<br>
 
-**Platform**
+## ttt
 
-* [RAM & VRAM layout](RAM)
-* [Display](display)
-* [Palettes](palette)
-* [Bits per Pixel (BPP)](BPP)
-* [.TIC File Format](TIC-File-Format)
-
-
-**API**
-
-> [Callbacks](API#callbacks)&nbsp;|
- [Drawing](API#drawing)&nbsp;|
- [Input](API#input)&nbsp;|
- [Sound](API#sound)&nbsp;|
- [Memory](API#memory)&nbsp;|
- [Utility](API#utilities)&nbsp;| [System](API#system) 
-
-
-**Built-in Tools**
-
-* [Hotkeys](Hotkeys)
-* [Console](Console)
-* [Code Editor](Home#code-editor)
-* [Sprite Editor](Sprite-editor)
-* [Map Editor](Home#map-editor)
-* [SFX Editor](SFX-editor)
-* [Music Editor](Music-editor)
-* [Command Line Arguments](Command-line-arguments)
+## tttt
 
 
 Other
