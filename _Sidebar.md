@@ -17,5 +17,10 @@
 
 #### love.keyboard.
 * [isDown(key)](love.keyboard.isdown)
+
+#### love.mouse.
+* [getX()](love.mouse.getX())
+* [getY()](love.mouse.getY())
+
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
