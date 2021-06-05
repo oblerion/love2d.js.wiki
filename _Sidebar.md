@@ -17,6 +17,7 @@
 * [newImage(filename)](love.graphics.newImage)
 * [newVideo(filename)](love.graphics.newVideo)
 * [draw(object,x,y,r,sx,sy)](love.graphics.draw)
+* [scale(w,h)](love.graphics.scale)
 
 #### love.audio.
 * [newSource(filename,type)](love.audio.newSource)
