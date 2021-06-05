@@ -1,5 +1,5 @@
 ## call
-math.random(min,max)
+math.random(min,max)<br>
 math.random(max)
 
 ## parameter
