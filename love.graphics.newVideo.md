@@ -3,6 +3,7 @@ love.graphics.newVideo(filename)
 
 ## parameter
 - filename : string path of file. be aware it can't verify path's file.
+<br> for web , use .webm
 
 ## return 
 return video object. can draw with [love.graphics.draw()](love.graphics.draw).
