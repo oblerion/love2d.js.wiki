@@ -2,7 +2,7 @@
 
 ## API
 #### love.
-* [init()](love.init)
+* [load()](love.load)
 * [update()](love.update)
 * [draw()](love.draw)
 
@@ -14,6 +14,7 @@
 * [rectangle(mode,x,y,w,h)](love.graphics.rectangle)
 * [circle(mode,x,y,radius)](love.graphics.circle)
 * [line(x,y,x2,y2)](love.graphics.line)
+* [newImage(filename)](love.graphics.newImage)
 
 #### love.keyboard.
 * [isDown(key)](love.keyboard.isdown)
