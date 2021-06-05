@@ -15,6 +15,8 @@
 * [circle(mode,x,y,radius)](love.graphics.circle)
 * [line(x,y,x2,y2)](love.graphics.line)
 * [newImage(filename)](love.graphics.newImage)
+* [newVideo(filename)](love.graphics.newVideo)
+* [draw(object,x,y,r,sx,sy)](love.graphics.draw)
 
 #### love.keyboard.
 * [isDown(key)](love.keyboard.isdown)
