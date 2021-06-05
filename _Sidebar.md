@@ -18,6 +18,9 @@
 * [newVideo(filename)](love.graphics.newVideo)
 * [draw(object,x,y,r,sx,sy)](love.graphics.draw)
 
+#### love.audio
+
+
 #### love.keyboard.
 * [isDown(key)](love.keyboard.isdown)
 
