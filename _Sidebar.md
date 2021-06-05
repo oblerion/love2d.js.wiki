@@ -19,7 +19,10 @@
 * [draw(object,x,y,r,sx,sy)](love.graphics.draw)
 
 #### love.audio
-
+* [newSource(filename)](love.audio.newSource)
+* [play(object)](love.audio.play)
+* [pause(object)](love.audio.pause)
+* [stop(object)](love.audio.stop)
 
 #### love.keyboard.
 * [isDown(key)](love.keyboard.isdown)
