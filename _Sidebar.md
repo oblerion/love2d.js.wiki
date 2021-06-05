@@ -18,7 +18,7 @@
 * [newVideo(filename)](love.graphics.newVideo)
 * [draw(object,x,y,r,sx,sy)](love.graphics.draw)
 
-#### love.audio
+#### love.audio.
 * [newSource(filename,type)](love.audio.newSource)
 * [play(object)](love.audio.play)
 * [pause(object)](love.audio.pause)
