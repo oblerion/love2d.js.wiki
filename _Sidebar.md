@@ -34,3 +34,4 @@
 
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
+* [setIcon(object)](love.window.setIcon)
