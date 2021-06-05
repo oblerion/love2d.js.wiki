@@ -1,6 +1,9 @@
 [Home](Home)<br>
 
 ## API
+#### math.
+* [random(min,max)](math.random)
+
 #### love.
 * [load()](love.load)
 * [update()](love.update)
