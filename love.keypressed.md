@@ -1,0 +1,10 @@
+## initialize
+love.keypressed:function(key,code,repeat)
+{<br>
+... code <br>
+}
+
+## parameter
+- key : string key ("a","z","ArrowUp","Escape")
+- code : ascii key code
+- repeat : true if key is repeat, false if not
