@@ -3,6 +3,7 @@
 ## API
 #### math.
 * [random(min,max)](math.random)
+* [rad(x)](math.rad)
 
 #### love.
 * [load()](love.load)
