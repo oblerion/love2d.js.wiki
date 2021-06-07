@@ -1,5 +1,5 @@
 ## initialize
-love.update= function()
+love.update = function()
 {
   ... code
 }
