@@ -1,5 +1,5 @@
 ## initialize
-love.keypressed = function(key,code,repeat)
+love.keypressed = function( key, code, repeat)
 {<br>
 ... code <br>
 }
