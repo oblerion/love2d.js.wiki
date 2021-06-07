@@ -10,8 +10,8 @@
 * [draw()](love.draw)
 * [keypressed(key,code,repeat)](love.keypressed)
 * [keyreleased()key,code,repeat](love.keyreleased)
-* [mousepressed()](love.mousepressed)
-* [mousereleased()](love.mousereleased)
+* [mousepressed(x,y,button,istouch)](love.mousepressed)
+* [mousereleased(x,y,button,istouch)](love.mousereleased)
 
 #### love.graphics.
 * [setColor(r,g,b,a)](love.graphics.setcolor)
