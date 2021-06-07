@@ -9,7 +9,7 @@
 * [update()](love.update)
 * [draw()](love.draw)
 * [keypressed(key,code,repeat)](love.keypressed)
-* [keyreleased()key,code,repeat](love.keyreleased)
+* [keyreleased(key,code,repeat)](love.keyreleased)
 * [mousepressed(x,y,button,istouch)](love.mousepressed)
 * [mousereleased(x,y,button,istouch)](love.mousereleased)
 
