@@ -1,5 +1,5 @@
 ## initialize
-love.keyreleased : function(key,code)<br>
+love.keyreleased = function(key,code)<br>
 {<br>
 ... code<br>
 }
