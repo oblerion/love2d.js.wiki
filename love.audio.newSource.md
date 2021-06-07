@@ -10,3 +10,5 @@ return at Song object,<br>
 play with [love.audio.play(object)](love.audio.play)<br>
 pause with [love.audio.pause(object)](love.audio.pause)<br>
 stop with [love.audio.stop(object)](love.audio.stop)
+set volume with [love.audio.setVolume(object)](love.audio.setVolume)
+get volume with [love.audio.getVolume(object)](love.audio.getVolume)
