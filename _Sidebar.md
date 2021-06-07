@@ -8,6 +8,10 @@
 * [load()](love.load)
 * [update()](love.update)
 * [draw()](love.draw)
+* [keypressed(key,code,repeat)](love.keypressed)
+* [keyreleased()key,code,repeat](love.keyreleased)
+* [mousepressed()](love.mousepressed)
+* [mousereleased()](love.mousereleased)
 
 #### love.graphics.
 * [setColor(r,g,b,a)](love.graphics.setcolor)
@@ -27,6 +31,8 @@
 * [play(object)](love.audio.play)
 * [pause(object)](love.audio.pause)
 * [stop(object)](love.audio.stop)
+* [setVolume(volume)](love.audio.setVolume)
+* [getVolume()](love.audio.getVolume)
 
 #### love.keyboard.
 * [isDown(key)](love.keyboard.isdown)
