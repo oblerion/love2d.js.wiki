@@ -24,6 +24,7 @@
 * [line(x,y,x2,y2)](love.graphics.line)
 * [newImage(filename)](love.graphics.newImage)
 * [newVideo(filename)](love.graphics.newVideo)
+* [newQuad(x,y,w,h)](love.graphics.newQuad)
 * [draw(object,[quad,]x,y,r,sx,sy)](love.graphics.draw)
 * [scale(w,h)](love.graphics.scale)
 
