@@ -46,4 +46,8 @@
 
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
+* [getMode(void)](love.window.getMode)
 * [setIcon(object)](love.window.setIcon)
+
+#### love.event
+* [quit(void)](love.event.quit)
