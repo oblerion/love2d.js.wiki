@@ -43,7 +43,9 @@
 * [getX()](love.mouse.getX)
 * [getY()](love.mouse.getY)
 * [isDown(btn,btn2,btn3)](love.mouse.isDown)
-
+#### love.touch.
+* [getPosition(id)](love.touch.getPosition) (>= b0.4)
+* [getTouches()](love.touch.getTouches) (>= b0.4)
 #### love.window.
 * [setMode(width,height)](love.window.setMode)
 * [getMode(void)](love.window.getMode)
