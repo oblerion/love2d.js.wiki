@@ -1,8 +1,10 @@
 ## initialize
-love.keyreleased = function(key,code)<br>
-{<br>
-... code<br>
+```js
+love.keyreleased = function(key,code)
+{
+... code
 }
+```
 
 ## parameter
 - key : string key ("a","z","ArrowUp","Escape")
