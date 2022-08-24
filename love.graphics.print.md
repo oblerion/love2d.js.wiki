@@ -1,6 +1,7 @@
 ## call
- love.graphics.print(text,x,y,r,sx)
-
+```js
+love.graphics.print(text,x,y,r,sx);
+```
 ## parameter
 - text : string text
 - x : x position
