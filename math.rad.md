@@ -1,6 +1,6 @@
 ## call
 ```js
-math.rad(x)
+math.rad(x);
 ```
 ## parameter
 - x : angle in degrees
