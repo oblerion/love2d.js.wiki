@@ -1,6 +1,7 @@
 ## call
+```js
 math.rad(x)
-
+```
 ## parameter
 - x : angle in degrees
 
