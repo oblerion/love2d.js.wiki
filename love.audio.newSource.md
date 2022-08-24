@@ -1,6 +1,7 @@
 ## call
-love.audio.newSource(filename,type)
-
+```js
+let song = love.audio.newSource(filename,type);
+```
 ## parameter
 - filename : string file path. be aware it can't verify path of file. file is (mp3 ogg wav)
 - type : "static" or "streaming" , once play or loop play
