@@ -1,7 +1,8 @@
 ## call
- love.graphics.draw(object ,x ,y ,r ,sx ,sy)<br>
- love.graphics.draw(object ,quad ,x ,y ,r ,sx ,sy)
-
+```js
+love.graphics.draw(object ,x ,y ,r ,sx ,sy);
+love.graphics.draw(object ,quad ,x ,y ,r ,sx ,sy);
+```
 ## parameter
 - object : Image or Video object
 - quad : quad object create by [love.graphics.newQuad()](love.graphics.newQuad)
