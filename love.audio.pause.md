@@ -1,6 +1,7 @@
 ## call
-love.audio.pause(object)
-
+```js
+love.audio.pause(object);
+```
 ## parameter
 - object : Song object
 
