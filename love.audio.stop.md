@@ -1,6 +1,7 @@
 ## call 
-love.audio.stop(object)
-
+```js
+love.audio.stop(object);
+```
 ## parameter
 - object : Song object
 
