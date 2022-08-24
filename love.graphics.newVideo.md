@@ -1,6 +1,7 @@
 ## call
-love.graphics.newVideo(filename)
-
+```js
+let vid = love.graphics.newVideo(filename);
+```
 ## parameter
 - filename : string path of file. be aware it can't verify path's file.
 <br> for web , use webm file
