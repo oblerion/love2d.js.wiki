@@ -1,6 +1,7 @@
 ## call
- love.keyboard.isDown(key)
-
+```js
+love.keyboard.isDown(key);
+```
 ## parameter
 - key : string of key
 
