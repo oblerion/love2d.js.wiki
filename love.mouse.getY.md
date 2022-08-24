@@ -1,5 +1,6 @@
 ## call
- love.mouse.getY()
-
+```js
+let my = love.mouse.getY();
+```
 ## return 
  mouse y position
