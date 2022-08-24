@@ -1,6 +1,10 @@
 ## initialize
-love.mousepressed = function(x, y, button, istouch){ ... code}
-
+```js
+love.mousepressed = function(x, y, button, istouch)
+{ 
+... code
+}
+```
 ## parameter
 - x : x mouse position
 - y : y mouse position
