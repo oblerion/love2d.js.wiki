@@ -1,5 +1,9 @@
 ## initialize
- love.draw = function(){ ...code}
-
+```js
+love.draw = function()
+{ 
+... code
+}
+```
 ## what is do
  draw loop function
