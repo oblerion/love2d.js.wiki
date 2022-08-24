@@ -1,7 +1,8 @@
 ## calling
-- love.graphics.setColor(r,g,b,a)
-- love.graphics.setColor(r,g,b)
-
+```js
+love.graphics.setColor(r,g,b,a);
+love.graphics.setColor(r,g,b);
+```
 ## parameter
 - r : red color (0 -> 255)
 - b : blue color (0 -> 255)
