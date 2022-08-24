@@ -1,6 +1,7 @@
 ## call
- love.graphics.setFont(font)
-
+```js
+love.graphics.setFont(font);
+```
 ## parameter
 - font : string name of font, not a path 
 
