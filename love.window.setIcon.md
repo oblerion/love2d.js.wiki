@@ -1,6 +1,7 @@
 ## call
-love.window.setIcon(object)
-
+```js
+love.window.setIcon(object);
+```
 ## parameter
 - object : Image object
 
