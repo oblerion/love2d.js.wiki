@@ -1,9 +1,10 @@
 ## initialize
+```js
 love.keypressed = function( key, code, repeat)
-{<br>
-... code <br>
+{
+... code
 }
-
+```
 ## parameter
 - key : string key ("a","z","ArrowUp","Escape")
 - code : ascii key code
