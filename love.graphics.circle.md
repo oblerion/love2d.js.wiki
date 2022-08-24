@@ -1,6 +1,7 @@
 ## call 
- love.graphics.circle(mode,x,y,radius)
-
+```js
+love.graphics.circle(mode,x,y,radius);
+```
 ## parameter
 - mode : "fill" or "line" draw mode
 - x : x position of center
