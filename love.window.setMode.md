@@ -1,6 +1,7 @@
 ## call
- love.window.setMode(width,height)
-
+```js
+love.window.setMode(width,height);
+```
 ## parameter
 - width : width of game
 - height : height of game
