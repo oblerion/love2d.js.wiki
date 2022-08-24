@@ -1,7 +1,8 @@
 ## call
-math.random(min,max)<br>
-math.random(max)
-
+```js
+math.random(min,max);
+math.random(max);
+```
 ## parameter
 - min : minimum number
 - max : maximum number
