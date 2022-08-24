@@ -1,6 +1,6 @@
 ## call
 ```js
-love.graphics.newImage(filename);
+let img = love.graphics.newImage(filename);
 ```
 ## parameter
 - filename : string path of image. be aware it's can't verify path of file. 
