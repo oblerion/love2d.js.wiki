@@ -1,6 +1,7 @@
 ## call
-love.audio.play(object)
-
+```js
+love.audio.play(object);
+```
 ## parameter
 - object : Song object
 
