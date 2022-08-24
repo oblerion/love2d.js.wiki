@@ -1,6 +1,7 @@
 ## call
- love.graphics.line(x,y,x2,y2)
-
+```js
+love.graphics.line(x,y,x2,y2);
+```
 ## parameter
 - x : x position start
 - y : y position start
