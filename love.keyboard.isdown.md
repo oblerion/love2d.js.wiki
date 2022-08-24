@@ -1,6 +1,6 @@
 ## call
 ```js
-if(love.keyboard.isDown(key)){}
+if(love.keyboard.isDown(key)){...}
 ```
 ## parameter
 - key : string of key
