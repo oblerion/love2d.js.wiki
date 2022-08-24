@@ -1,6 +1,7 @@
 ## CALL
-let t = love.touch.getPosition(id)
-
+```js
+let t = love.touch.getPosition(id);
+```
 ## PARAMETER
 id : number >= 0 , id of touche
 
