@@ -1,5 +1,6 @@
 ## CALL
-let t = love.touch.getTouches()
-
+```js
+let t = love.touch.getTouches();
+```
 ## RETURN
 t : array , list of id touch
