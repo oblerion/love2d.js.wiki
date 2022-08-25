@@ -6,4 +6,4 @@ Welcome to the love2d.js wiki!<br>
 It can't load ttf file in this time.
 - love.window.setMode() can't set fullscreen.  
 - love.graphics.print(text,x,y,r,sx) sx can set only font size  
-- some limitation due at your browsers can do and don't do
+- some limitation due at your browsers can do and can't do
