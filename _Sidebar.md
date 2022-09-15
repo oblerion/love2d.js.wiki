@@ -1,6 +1,53 @@
 [Home](Home)<br>
+## API >= b0.5
+#### math
+* [math_random(min,max)](math_random)
+#### love
+* [love.load()](love.load)
+* [love.update()](love.update)
+* [love.draw()](love.draw)
+* [love.keypressed(key,code,repeat)](love.keypressed)
+* [love.keyreleased(key,code,repeat)](love.keyreleased)
+* [love.mousepressed(x,y,button,istouch)](love.mousepressed)
+* [love.mousereleased(x,y,button,istouch)](love.mousereleased)
+#### graphics
+* [love.graphics_setColor(r,g,b,a)](love.graphics_setcolor)
+* [love.graphics_getColor()](love.graphics_getcolor)
+* [love.graphics_setFont(font)](love.graphics_setfont)
+* [love.graphics_print(text,x,y,r,sx)](love.graphics_print)
+* [love.graphics_rectangle(mode,x,y,w,h)](love.graphics_rectangle)
+* [love.graphics_circle(mode,x,y,radius)](love.graphics_circle)
+* [love.graphics_line(x,y,x2,y2)](love.graphics_line)
+* [love.graphics_newImage(filename)](love.graphics_newImage)
+* [love.graphics_newVideo(filename)](love.graphics_newVideo)
+* [love.graphics_newQuad(x,y,w,h)](love.graphics_newQuad)
+* [love.graphics_draw(object,[quad,]x,y,r,sx,sy)](love.graphics_draw)
+* [love.graphics_scale(w,h)](love.graphics_scale)
+#### audio
+* [love.audio_newSource(filename,type)](love.audio_newSource)
+* [love.audio_play(object)](love.audio_play)
+* [love.audio_pause(object)](love.audio_pause)
+* [love.audio_stop(object)](love.audio_stop)
+* [love.audio_setVolume(volume)](love.audio_setVolume)
+* [love.audio_getVolume()](love.audio_getVolume)
+#### keyboard
+* [love.keyboard_isDown(key)](love.keyboard_isdown)
+#### mouse
+* [love.mouse_getX()](love.mouse_getX)
+* [love.mouse_getY()](love.mouse_getY)
+* [love.mouse_isDown(btn,btn2,btn3)](love.mouse_isDown)
+#### touch
+* [love.touch_getPosition(id)](love.touch_getPosition)
+* [love.touch_getTouches()](love.touch_getTouches)
+#### window
+* [love.window_setMode(width,height)](love.window.setMode)
+* [love.window_getWidth(void)](love.window_getWidth)
+* [love.window_getHeight(void)](love.window_getHeight)
+* [love.window_setIcon(object)](love.window_setIcon)
+#### event
+* [love.event_quit(void)](love.event_quit)
 
-## API
+## API < b0.5
 #### math.
 * [random(min,max)](math.random)
 * [rad(x)](math.rad)
