@@ -46,7 +46,9 @@
 * [love.window_setIcon(object)](love.window_setIcon)
 #### event
 * [love.event_quit(void)](love.event_quit)
-
+#### timer
+* [love.timer_getDelta(void)](love.timer_getDelta)
+------------------------------------------------------
 ## API < b0.5
 #### math.
 * [random(min,max)](math.random)
