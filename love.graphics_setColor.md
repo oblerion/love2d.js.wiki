@@ -10,5 +10,5 @@ love.graphics_setColor(r,g,b);
 - a : alpha color (0 -> 255) or (0->1)
 
 ## what is do
- set color for all drawing after
+ set color for all drawing after<br>
  can use range 0->255 or 0->1, not two in same time.
