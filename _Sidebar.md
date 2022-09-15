@@ -49,6 +49,7 @@
 #### timer
 * [love.timer_getDelta(void)](love.timer_getDelta)
 #### [Canvas](Canvas)
+#### [Color](Color)
 ------------------------------------------------------
 ## API < b0.5
 #### math.
