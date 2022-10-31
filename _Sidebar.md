@@ -48,8 +48,10 @@
 * [love.event_quit(void)](love.event_quit)
 #### timer
 * [love.timer_getDelta(void)](love.timer_getDelta)
+#### [Love](Love)
 #### [Canvas](Canvas)
 #### [Color](Color)
+
 ------------------------------------------------------
 ## API < b0.5
 #### math.
