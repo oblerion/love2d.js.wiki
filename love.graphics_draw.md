@@ -1,5 +1,6 @@
 ## call
 ```js
+love.graphics_draw(object ,x ,y ,r);
 love.graphics_draw(object ,x ,y ,r ,sx ,sy);
 love.graphics_draw(object ,quad ,x ,y ,r ,sx ,sy);
 ```
