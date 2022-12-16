@@ -3,7 +3,7 @@
 
 
 
-### [class Love](wiki/love)
+### [class Love](class_love)
 * [love.load()](love.load)
 * [love.update()](love.update)
 * [love.draw()](love.draw)
@@ -50,8 +50,8 @@
 * [love.event_quit(void)](love.event_quit)
 #### timer
 * [love.timer_getDelta(void)](love.timer_getDelta)
-### [class Canvas](Canvas)
-### [class Color](Color)
+### [class Canvas](class_canvas)
+### [class Color](class_color)
 ### math
 * [math_random(min,max)](math_random)
 ### [function disableRightClickMenu()](function_disableRightClickMenu)
