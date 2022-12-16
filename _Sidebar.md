@@ -3,7 +3,7 @@
 
 
 
-### [class Love](Love)
+### [class Love](love)
 * [love.load()](love.load)
 * [love.update()](love.update)
 * [love.draw()](love.draw)
