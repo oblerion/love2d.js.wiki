@@ -12,6 +12,7 @@
 * [love.mousereleased(x,y,button,istouch)](love.mousereleased)
 #### graphics
 * [love.graphics_setColor(r,g,b,a)](love.graphics_setcolor)
+* [love.graphics_setAlpha(a)](love.graphics_setAlpha)
 * [love.graphics_getColor()](love.graphics_getcolor)
 * [love.graphics_setFont(font)](love.graphics_setfont)
 * [love.graphics_print(text,x,y,r,sx)](love.graphics_print)
