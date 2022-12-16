@@ -53,7 +53,7 @@
 ### math
 * [math_random(min,max)](https://github.com/oblerion/love2d.js/wiki/math_random)
 ### [function disableRightClickMenu()](https://github.com/oblerion/love2d.js/wiki/function_disableRightClickMenu)
-### [function disableConsole()](https://github.com/oblerion/love2d.js/wiki/function_disableRightClickMenu)
+### [function disableConsole()](https://github.com/oblerion/love2d.js/wiki/function_disableConsole())
 
 ------------------------------------------------------
 ## API < b0.5
