@@ -1,8 +1,9 @@
 [Home](Home)<br>
 ## API >= b0.5
-#### math
-* [math_random(min,max)](math_random)
-#### love
+
+
+
+### [class Love](Love)
 * [love.load()](love.load)
 * [love.update()](love.update)
 * [love.draw()](love.draw)
@@ -49,9 +50,12 @@
 * [love.event_quit(void)](love.event_quit)
 #### timer
 * [love.timer_getDelta(void)](love.timer_getDelta)
-#### [Love](Love)
-#### [Canvas](Canvas)
-#### [Color](Color)
+### [class Canvas](Canvas)
+### [class Color](Color)
+### math
+* [math_random(min,max)](math_random)
+### [function disableRightClickMenu()](function_disableRightClickMenu)
+### [function disableConsole()](function_disableRightClickMenu)
 
 ------------------------------------------------------
 ## API < b0.5
