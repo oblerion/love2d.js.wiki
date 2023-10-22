@@ -44,16 +44,15 @@
 * [love.window_getWidth(void)](https://github.com/oblerion/love2d.js/wiki/love.window_getWidth)
 * [love.window_getHeight(void)](https://github.com/oblerion/love2d.js/wiki/love.window_getHeight)
 * [love.window_setIcon(object)](https://github.com/oblerion/love2d.js/wiki/love.window_setIcon)
+#### system
+* [love.system_openURL(url)](https://github.com/oblerion/love2d.js/wiki/love.system_openURL)
 #### event
 * [love.event_quit(void)](https://github.com/oblerion/love2d.js/wiki/love.event_quit)
 #### timer
 * [love.timer_getDelta(void)](https://github.com/oblerion/love2d.js/wiki/love.timer_getDelta)
-### [class Canvas](https://github.com/oblerion/love2d.js/wiki/class_canvas)
-### [class Color](https://github.com/oblerion/love2d.js/wiki/class_color)
 ### math
 * [math_random(min,max)](https://github.com/oblerion/love2d.js/wiki/math_random)
-### [function disableRightClickMenu()](https://github.com/oblerion/love2d.js/wiki/function_disableRightClickMenu)
-### [function disableConsole()](https://github.com/oblerion/love2d.js/wiki/function_disableConsole())
+
 
 ------------------------------------------------------
 ## API < b0.5
