@@ -1,6 +1,2 @@
-### constructor
-```js
-let love = new Love();
-```
-it create main canvas and load all event on it.<br>
+love variable is inialised in love2d.js, it make with Love class.<br>
 it's object with all you need for use this framework.
