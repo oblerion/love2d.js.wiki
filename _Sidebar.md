@@ -1,5 +1,5 @@
 [Home](Home)<br>
-## API >= b0.5
+## API
 
 ### [class Love](https://github.com/oblerion/love2d.js/wiki/class_love)
 * [love.load()](https://github.com/oblerion/love2d.js/wiki/love.load)
