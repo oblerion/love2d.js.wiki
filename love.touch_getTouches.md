@@ -1,3 +1,4 @@
+**not working on all touch screen, use mouse input**
 ## CALL
 ```js
 let t = love.touch_getTouches();
