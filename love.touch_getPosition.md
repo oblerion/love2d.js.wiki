@@ -1,4 +1,4 @@
-**not working on all touch screen, use mouse input  **
+**not working on all touch screen, use mouse input**
 
 ## CALL
 ```js
